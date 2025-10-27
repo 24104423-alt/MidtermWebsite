@@ -1,0 +1,125 @@
+body {
+    background: linear-gradient(135deg, #000000, #79030d, #ca1f27);
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+  }
+  
+
+  header {
+    text-align: center;
+    padding: 2.5rem 1rem;
+  }
+  header h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+  }
+  header p {
+    font-style: italic;
+    font-size: 1.1rem;
+  }
+  header hr {
+    width: 50%;
+    margin: 1.5rem auto;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+  }
+  
+
+  main {
+    max-width: 900px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+  }
+  
+
+  section {
+    margin-bottom: 3rem;
+  }
+  h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+  }
+  
+
+  img {
+    width: 100%;
+    border-radius: 0.75rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+    margin-bottom: 1rem;
+    transition: transform 0.3s ease;
+  }
+  img:hover {
+    transform: scale(1.03);
+  }
+  
+
+  ul {
+    list-style: disc;
+    padding-left: 2rem;
+  }
+  
+ 
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.1);
+  }
+  th, td {
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 0.6rem;
+  }
+  th {
+    background: rgba(201, 200, 200, 0.8);
+  }
+  
+
+  form label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 0.3rem;
+  }
+  form input, form textarea {
+    width: 100%;
+    padding: 0.6rem;
+    border-radius: 0.4rem;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    margin-bottom: 1rem;
+  }
+  button {
+    background: linear-gradient(to right, #b81515, #630005);
+    color: white;
+    font-weight: bold;
+    padding: 0.6rem 1.5rem;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+  }
+  button:hover {
+    opacity: 0.8;
+  }
+  
+
+  footer {
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    background: linear-gradient(to right, #1b0303, #470606);
+  }
+  
+  
+  a {
+    color: #a5b4fc;
+    text-decoration: underline;
+  }
+  a:hover {
+    color: #e0e7ff;
+  }
+  
